@@ -1,0 +1,21 @@
+# Dicionário das Seções (Guia de Preenchimento)
+
+Referência rápida sobre o objetivo e o padrão de escrita de cada bloco do template de artigos.
+
+---
+
+## Bloco 1: Orientação para o Cliente
+
+* **Finalidade:** Texto pronto para envio direto ao cliente no canal de atendimento.
+* **Padrão de redação:** Linguagem simples e objetiva, sem jargões técnicos (*banco de dados, query, XML, log, cache*). Referenciar exatamente os nomes de menus, abas e botões exibidos na interface do sistema.
+
+---
+
+## Bloco 2: Procedimento Interno (Suporte & Desenvolvimento)
+
+* **Sintoma:** Mensagem de erro exata exibida na tela ou comportamento travado relatado no chamado.
+* **Causa Raiz:** Regra de negócio ou falha técnica que origina o bloqueio.
+* **Checklist de Validação:** Verificações obrigatórias a serem executadas pelo suporte antes de escalar o caso para QA ou Desenvolvimento.
+* **Tabela(s) envolvida(s):** Tabelas e colunas do banco de dados associadas à rotina (referência para análise técnica).
+* **Caminho do log:** Diretório local onde o sistema armazena os registros de erro e arquivos XML rejeitados para coleta de evidências.
+* **Critério para escalar:** Condição objetiva que determina quando as validações operacionais foram esgotadas e o chamado deve ser encaminhado para análise de bug.
