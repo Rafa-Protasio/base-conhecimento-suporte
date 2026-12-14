@@ -19,10 +19,10 @@ A Receita Federal bloqueou a emissão da **NF-e de Saída** devido a dados incom
    * Verifique se o **NCM** possui **8 dígitos válidos** e vigentes na tabela da Receita Federal.
 3. **Unidade de Medida (`Cadastros > Produtos`):**
    * Confirme se o campo **Unidade Comercial** está preenchido com uma sigla padrão (ex: `UN`, `CX`, `KG`, `PC`) e sem caracteres especiais.
-
+     
 Após ajustar e clicar em **Salvar**, reabra a nota fiscal e clique em **Transmitir / Reprocessar**.
 
----
+> **Atenção — Fluxo sem salvar antes de autorizar/fechar:** Se a nota for preenchida sem salvar previamente e ocorrer o erro **"Objeto não referenciado"** ao tentar autorizar ou fechar, **feche o sistema e abra novamente**, refaça a nota do início e clique em **Salvar** antes de clicar em **Fechar nota fiscal** ou **Transmitir / Reprocessar**.
 
 ## Procedimento Interno (Suporte & Desenvolvimento)
 
